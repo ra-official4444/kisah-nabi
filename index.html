@@ -1,0 +1,814 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ketika Para Nabi Diuji — E-Book Refleksi + Bonus Doa</title>
+
+  <meta name="description" content="E-book refleksi kisah Nabi & Rasul untuk hati yang lelah, dilengkapi bonus doa berdasarkan Al-Qur’an & Hadis. Harga Rp40.000. Tersedia di Lynk RA Official." />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#0B3A2E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg1:#f6fffb;
+      --bg2:#ffffff;
+      --ink:#0b1220;
+      --muted:#425466;
+      --line:rgba(11,58,46,.14);
+
+      --shadow: 0 18px 50px rgba(16, 24, 40, .10);
+      --shadow2: 0 10px 30px rgba(16, 24, 40, .08);
+
+      --g1:#0b3a2e;
+      --g2:#0f5a45;
+      --accent:#12b981;
+
+      --radius:18px;
+      --radius2:24px;
+      --max:1100px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(1200px 600px at 12% 10%, rgba(18,185,129,.16), transparent 55%),
+        radial-gradient(1000px 520px at 88% 12%, rgba(14,162,113,.14), transparent 55%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+    }
+
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:26px 18px 76px}
+    .topbar{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:14px; padding:10px 6px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px; text-decoration:none;
+      font-weight:800; letter-spacing:-.02em;
+    }
+    .logo{
+      width:38px; height:38px; border-radius:12px;
+      background: linear-gradient(135deg, var(--g1), var(--g2));
+      box-shadow: 0 10px 22px rgba(11,58,46,.22);
+      position:relative; overflow:hidden;
+    }
+    .logo:after{
+      content:"";
+      position:absolute; inset:-30%;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.50), transparent 55%);
+      transform: rotate(18deg);
+    }
+    .brand small{
+      display:block; font-weight:600; color:var(--muted); margin-top:2px;
+      letter-spacing:0;
+    }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:12px 14px;
+      border-radius: 14px;
+      text-decoration:none;
+      border:1px solid rgba(18,185,129,.22);
+      background: rgba(255,255,255,.70);
+      box-shadow: var(--shadow2);
+      font-weight:800;
+      transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+      cursor:pointer;
+    }
+    .btn:hover{transform: translateY(-1px); box-shadow: var(--shadow);}
+    .btn.primary{
+      background: linear-gradient(135deg, var(--g1), var(--g2));
+      color:#fff;
+      border: 1px solid rgba(255,255,255,.18);
+    }
+    .btn.primary:hover{background: linear-gradient(135deg, #073026, #0d4f3d);}
+    .btn.ghost{
+      background: rgba(255,255,255,.58);
+    }
+
+    .hero{
+      margin-top:14px;
+      border:1px solid var(--line);
+      border-radius: var(--radius2);
+      background: linear-gradient(135deg, rgba(255,255,255,.84), rgba(255,255,255,.64));
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .heroInner{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:22px;
+      padding:26px;
+      align-items:stretch;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(18,185,129,.22);
+      background: rgba(18,185,129,.08);
+      color:#0b3a2e;
+      font-weight:800;
+      font-size:13px;
+      width:fit-content;
+    }
+    h1{
+      margin:12px 0 10px;
+      font-size: clamp(26px, 4vw, 42px);
+      line-height:1.08;
+      letter-spacing:-.03em;
+    }
+    .subtitle{
+      color:var(--muted);
+      font-size: 15.5px;
+      line-height:1.7;
+      margin: 0 0 16px;
+      max-width: 62ch;
+    }
+
+    .priceRow{
+      display:flex; flex-wrap:wrap; align-items:center; gap:10px;
+      margin: 10px 0 0;
+    }
+    .priceTag{
+      display:inline-flex; align-items:baseline; gap:10px;
+      padding:10px 12px;
+      border-radius: 16px;
+      border: 1px solid rgba(11,58,46,.14);
+      background: rgba(255,255,255,.72);
+      box-shadow: var(--shadow2);
+    }
+    .priceTag .label{font-size:12px; font-weight:800; color:rgba(66,84,102,.9)}
+    .priceTag .price{font-size:18px; font-weight:900; color:#0b3a2e; letter-spacing:-.02em}
+    .miniNote{
+      font-size:12.5px; color:rgba(66,84,102,.88); line-height:1.5;
+      max-width: 52ch;
+    }
+
+    .metaRow{
+      display:flex; flex-wrap:wrap; gap:10px;
+      margin: 14px 0 0;
+    }
+    .chip{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.7);
+      border:1px solid rgba(11,58,46,.12);
+      color: #0b3a2e;
+      font-weight:800;
+      font-size: 13px;
+    }
+
+    .heroCard{
+      border-radius: 18px;
+      border:1px solid rgba(11,58,46,.14);
+      background: rgba(255,255,255,.70);
+      box-shadow: var(--shadow2);
+      padding:18px;
+      height:100%;
+      display:flex; flex-direction:column; justify-content:space-between;
+    }
+    .heroCard h3{margin:0 0 10px; font-size:16px; letter-spacing:-.01em;}
+    .list{
+      margin:0; padding-left:18px; color:var(--muted); line-height:1.75; font-size:14px;
+    }
+    .ctaRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px;}
+
+    .grid{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    .card{
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.78);
+      box-shadow: var(--shadow2);
+      padding:18px;
+      overflow:hidden;
+    }
+    .card h2{
+      margin:0 0 10px;
+      font-size: 18px;
+      letter-spacing:-.02em;
+    }
+    .card p{
+      margin:0 0 12px;
+      color: var(--muted);
+      line-height:1.75;
+      font-size:14.5px;
+    }
+
+    .sectionTitle{
+      margin-top:22px;
+      display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    }
+    .sectionTitle h2{
+      margin:0;
+      font-size: 18px;
+      letter-spacing:-.02em;
+    }
+    .sectionTitle span{
+      color:var(--muted); font-size:13px;
+    }
+
+    /* Curiosity highlight */
+    .teaser{
+      margin-top:12px;
+      border:1px solid rgba(18,185,129,.22);
+      background: rgba(18,185,129,.10);
+      border-radius: 18px;
+      padding:14px;
+      color:#0b3a2e;
+    }
+    .teaser b{display:block; margin-bottom:6px;}
+    .blurBox{
+      margin-top:12px;
+      border-radius: 18px;
+      border:1px dashed rgba(11,58,46,.22);
+      background: rgba(255,255,255,.66);
+      padding:14px;
+      position:relative;
+      overflow:hidden;
+    }
+    .blurText{
+      filter: blur(3.5px);
+      user-select:none;
+      color: rgba(11,58,46,.88);
+      line-height:1.9;
+      font-weight:700;
+      letter-spacing:-.01em;
+    }
+    .blurOverlay{
+      position:absolute; inset:0;
+      display:flex; align-items:center; justify-content:center;
+      padding:16px;
+      background: linear-gradient(180deg, rgba(255,255,255,.22), rgba(255,255,255,.88));
+      text-align:center;
+      color:#0b3a2e;
+      font-weight:900;
+    }
+    .blurOverlay .small{
+      display:block; margin-top:6px; font-weight:700;
+      color: rgba(66,84,102,.88); font-size:12.5px;
+    }
+
+    .ebookBlock{
+      margin-top:10px;
+      padding:18px;
+      border-radius: var(--radius);
+      border:1px solid rgba(11,58,46,.14);
+      background: linear-gradient(180deg, rgba(255,255,255,.80), rgba(255,255,255,.62));
+      box-shadow: var(--shadow2);
+    }
+    .ebookBlock h3{margin:0 0 6px; font-size:16px;}
+    .ebookBlock .lead{
+      color:var(--muted);
+      margin:0 0 14px;
+      line-height:1.8;
+      font-size:14.5px;
+    }
+    .chapters{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap:10px;
+    }
+    .chapter{
+      border:1px solid rgba(11,58,46,.12);
+      background: rgba(255,255,255,.74);
+      border-radius: 16px;
+      padding:12px 12px;
+    }
+    .chapter b{display:block; font-size:13.5px; margin-bottom:6px;}
+    .chapter span{display:block; color:var(--muted); font-size:13px; line-height:1.65;}
+
+    .duaGrid{margin-top:12px; display:grid; grid-template-columns: 1fr; gap:12px;}
+    .dua{
+      border:1px solid rgba(11,58,46,.14);
+      background: rgba(255,255,255,.76);
+      border-radius: 18px;
+      padding:16px 16px;
+    }
+    .duaTop{
+      display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;
+      margin-bottom:10px; align-items:flex-start;
+    }
+    .duaTop b{font-size:14.5px;}
+    .src{
+      font-size:12px; font-weight:900;
+      color:#0b3a2e;
+      background: rgba(18,185,129,.10);
+      border:1px solid rgba(18,185,129,.18);
+      padding:6px 10px;
+      border-radius:999px;
+      white-space:nowrap;
+    }
+    .arab{
+      font-size:22px;
+      line-height:1.9;
+      text-align:right;
+      direction: rtl;
+      font-family: "Amiri", "Scheherazade New", serif;
+      color:#0b3a2e;
+      margin: 0 0 10px;
+    }
+    .latin{margin: 0 0 8px; color: var(--muted); font-size: 13.8px; line-height:1.65; font-style: italic;}
+    .arti{margin: 0 0 8px; color: #12212a; font-size: 14.5px; line-height:1.8;}
+    .renungan{
+      margin: 0;
+      color: var(--muted);
+      font-size: 13.8px;
+      line-height:1.8;
+      border-left: 3px solid rgba(18,185,129,.45);
+      padding-left: 12px;
+    }
+
+    .value{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:14px;
+      margin-top:14px;
+    }
+    .check{
+      margin:0;
+      padding-left:18px;
+      color: var(--muted);
+      line-height:1.85;
+      font-size:14.5px;
+    }
+    .highlight{
+      border-radius: 18px;
+      border:1px solid rgba(18,185,129,.22);
+      background: rgba(18,185,129,.10);
+      padding:16px;
+      color:#0b3a2e;
+    }
+    .highlight b{display:block; margin-bottom:6px;}
+    .highlight p{margin:0; color:rgba(11,58,46,.86); line-height:1.75; font-size:14px;}
+
+    /* Testimonials */
+    .testiGrid{
+      margin-top:12px;
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:12px;
+    }
+    .testi{
+      border:1px solid rgba(11,58,46,.12);
+      background: rgba(255,255,255,.78);
+      border-radius: 18px;
+      padding:14px;
+      box-shadow: var(--shadow2);
+    }
+    .testi p{margin:0 0 10px; color:var(--muted); line-height:1.75; font-size:14px;}
+    .testi .who{
+      display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+      color:#0b3a2e; font-weight:900; font-size:13px;
+    }
+    .badge{
+      font-size:12px;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(18,185,129,.18);
+      background: rgba(18,185,129,.10);
+      color:#0b3a2e;
+      font-weight:900;
+    }
+
+    /* Sticky bottom CTA */
+    .sticky{
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      padding: 10px 12px;
+      background: rgba(255,255,255,.76);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(11,58,46,.14);
+      z-index: 30;
+    }
+    .stickyInner{
+      max-width: var(--max);
+      margin: 0 auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      padding: 0 6px;
+    }
+    .stickyInner .left{
+      display:flex; flex-direction:column; gap:2px;
+    }
+    .stickyInner .left b{font-size:13.5px; letter-spacing:-.01em}
+    .stickyInner .left span{font-size:12.5px; color: rgba(66,84,102,.9)}
+    .stickyInner .right{display:flex; gap:10px; align-items:center}
+
+    /* Social proof popup */
+    .pop{
+      position: fixed;
+      left: 14px;
+      bottom: 86px;
+      z-index: 40;
+      width: min(360px, calc(100vw - 28px));
+      border-radius: 16px;
+      border: 1px solid rgba(11,58,46,.14);
+      background: rgba(255,255,255,.86);
+      box-shadow: var(--shadow);
+      padding: 12px 12px;
+      display:none;
+      align-items:flex-start;
+      gap:10px;
+      overflow:hidden;
+    }
+    .pop .dot{
+      width:10px; height:10px; border-radius:999px;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(18,185,129,.12);
+      margin-top:4px;
+      flex: 0 0 auto;
+    }
+    .pop .txt{
+      flex:1;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: rgba(11,18,32,.92);
+      font-weight: 700;
+    }
+    .pop .sub{
+      display:block;
+      margin-top:3px;
+      font-size: 12px;
+      color: rgba(66,84,102,.92);
+      font-weight: 600;
+    }
+    .pop .x{
+      border:0; background:transparent; cursor:pointer;
+      font-size:18px; line-height:1;
+      color: rgba(66,84,102,.9);
+      padding:2px 6px;
+      margin-left:2px;
+    }
+
+    footer{
+      margin-top:22px;
+      border-top: 1px solid rgba(11,58,46,.12);
+      padding-top:16px;
+      color: rgba(66,84,102,.9);
+      font-size: 12.5px;
+      line-height:1.7;
+      display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+      padding-bottom: 58px; /* room for sticky */
+    }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .testiGrid{grid-template-columns: repeat(2, 1fr);}
+    }
+    @media (max-width: 880px){
+      .heroInner{grid-template-columns: 1fr; padding:18px;}
+      .grid{grid-template-columns: 1fr;}
+      .value{grid-template-columns: 1fr;}
+      .chapters{grid-template-columns: 1fr;}
+    }
+    @media (max-width: 560px){
+      .testiGrid{grid-template-columns: 1fr;}
+      .stickyInner{flex-direction:column; align-items:stretch}
+      .stickyInner .right{justify-content:space-between}
+      .pop{left: 12px; right: 12px; width: auto;}
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      .btn{transition:none}
+      .btn:hover{transform:none}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <div class="topbar">
+      <a class="brand" href="#">
+        <span class="logo" aria-hidden="true"></span>
+        <span>
+          RA Official
+          <small>E-Book Refleksi • Kisah Nabi & Rasul</small>
+        </span>
+      </a>
+
+      <a class="btn primary" href="https://lynk.id/raofficial" target="_blank" rel="noopener">
+        Beli di Lynk
+      </a>
+    </div>
+
+    <section class="hero" aria-label="Hero">
+      <div class="heroInner">
+        <div>
+          <span class="pill">📖 E-Book + Bonus Doa</span>
+          <h1>Ketika Para Nabi Diuji, Mereka Tetap Taat</h1>
+          <p class="subtitle">
+            Bukan sekadar cerita—ini adalah refleksi untuk menenangkan hati:
+            tentang sabar, harap, dan kembali kepada Allah ketika hidup terasa berat.
+          </p>
+
+          <div class="priceRow">
+            <div class="priceTag">
+              <span class="label">Harga</span>
+              <span class="price">Rp40.000</span>
+            </div>
+            <div class="miniNote">
+              Cocok untuk dibaca malam hari sebagai renungan singkat.
+            </div>
+          </div>
+
+          <div class="ctaRow">
+            <a class="btn primary" href="https://lynk.id/raofficial" target="_blank" rel="noopener">Dapatkan Sekarang</a>
+            <a class="btn ghost" href="#testimoni">Lihat Testimoni</a>
+            <a class="btn ghost" href="#bonus">Lihat Bonus Doa</a>
+          </div>
+
+          <div class="metaRow" aria-label="Fitur ringkas">
+            <span class="chip">✔ Bahasa lembut & menenangkan</span>
+            <span class="chip">✔ Hikmah modern, mudah dipahami</span>
+            <span class="chip">✔ Bonus doa Arab + Latin + arti</span>
+          </div>
+
+          <div class="teaser">
+            <b>Highlight </b>
+            Di salah satu bagian, ada kalimat yang sering “ngena” ke banyak orang:  
+            <i>“Kadang Allah tidak mengubah keadaanmu dulu… tapi membentuk hatimu.”</i>
+          </div>
+
+          <div class="blurBox" aria-label="Teaser diblur">
+            <div class="blurText">
+              “Kalau hari ini kamu merasa sendirian dalam perjuangan,
+              ingatlah—para nabi pun pernah berada di titik itu.
+              Mereka tetap berjalan, bukan karena selalu kuat,
+              tapi karena percaya: Allah tidak pernah jauh…”
+            </div>
+            <div class="blurOverlay">
+              Preview sengaja dikunci.
+              <span class="small">Buka versi lengkapnya di Lynk • Rp40.000</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="heroCard" aria-label="Ringkasan isi">
+          <div>
+            <h3>Di dalamnya kamu akan menemukan</h3>
+            <ul class="list">
+              <li>10 refleksi dari kisah Nabi & Rasul</li>
+              <li>Hikmah untuk kehidupan hari ini (tenang & relevan)</li>
+              <li>Penutup: bonus doa dengan lafadz (Arab + Latin + terjemahan)</li>
+            </ul>
+          </div>
+
+          <div style="margin-top:14px">
+            <h3 style="margin:0 0 8px">Bonus Eksklusif</h3>
+            <ul class="list">
+              <li>Doa berdasarkan Al-Qur’an & Hadis</li>
+              <li>✔ Arab + Latin + Terjemahan</li>
+              <li>✔ Renungan singkat, tidak berat</li>
+            </ul>
+
+            <div class="ctaRow" style="margin-top:14px">
+              <a class="btn primary" href="https://lynk.id/raofficial" target="_blank" rel="noopener">Beli di Lynk</a>
+              <a class="btn" href="#isi">Lihat Struktur</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="grid" aria-label="Dua blok utama">
+      <section class="card" id="isi">
+        <h2>1) KETIKA PARA NABI DIUJI, MEREKA TETAP TAAT</h2>
+        <p><b>Refleksi Kisah Nabi & Rasul untuk Hati yang Lelah</b></p>
+        <p>
+          Disusun ringkas, bukan panjang dan berat. Tiap bagian dibuat seperti “teman malam”:
+          menenangkan, menguatkan, lalu mengajak kembali berharap.
+        </p>
+        <p style="margin-bottom:0">
+          Cocok untuk kamu yang ingin tetap taat, walau sedang lelah.
+        </p>
+      </section>
+
+      <section class="card" id="bonus">
+        <h2>2) BONUS DOA BERDASARKAN AL-QUR’AN & HADIS</h2>
+        <p><b>Penutup untuk Hati yang Lelah namun Ingin Tetap Taat</b></p>
+        <p>
+          Doa-doa pilihan yang masyhur, lengkap dengan: <b>Arab + Latin + terjemahan</b>,
+          plus renungan singkat setelahnya agar hati lebih tenang.
+        </p>
+        <p style="margin-bottom:0">
+          Dibuat untuk dipakai—bukan hanya dibaca.
+        </p>
+      </section>
+    </div>
+
+    <div class="sectionTitle">
+      <h2>Struktur Refleksi (Ringkas)</h2>
+      <span>Ini gambaran isinya (tanpa membuka semuanya)</span>
+    </div>
+
+    <section class="ebookBlock" aria-label="Preview isi ebook">
+      <h3>Daftar Refleksi</h3>
+      <p class="lead">
+        Tiap poin berisi: kisah singkat → hikmah modern → renungan malam.
+        (Versi lengkap punya narasi yang lebih “ngena”.)
+      </p>
+
+      <div class="chapters" aria-label="Daftar bab">
+        <div class="chapter"><b>1. Nabi Adam A.S</b><span>Kesalahan & kembali kepada Allah.</span></div>
+        <div class="chapter"><b>2. Nabi Nuh A.S</b><span>Sabar panjang saat hasil belum terlihat.</span></div>
+        <div class="chapter"><b>3. Nabi Ibrahim A.S</b><span>Ikhlas melepaskan demi Allah.</span></div>
+        <div class="chapter"><b>4. Nabi Ismail A.S</b><span>Taat dengan hati yang ridha.</span></div>
+        <div class="chapter"><b>5. Nabi Yusuf A.S</b><span>Menjaga hati di tempat yang gelap.</span></div>
+        <div class="chapter"><b>6. Nabi Ayyub A.S</b><span>Sabar tanpa menyalahkan Allah.</span></div>
+        <div class="chapter"><b>7. Nabi Musa A.S</b><span>Takut yang diatasi iman.</span></div>
+        <div class="chapter"><b>8. Nabi Dawud A.S</b><span>Kekuatan hati yang tunduk.</span></div>
+        <div class="chapter"><b>9. Nabi Sulaiman A.S</b><span>Nikmat & rendah hati.</span></div>
+        <div class="chapter"><b>10. Nabi Muhammad ﷺ</b><span>Bertahan dalam cinta & doa.</span></div>
+      </div>
+
+      <div class="teaser" style="margin-top:14px">
+        <b>Bagian yang paling banyak disukai pembaca</b>
+        Refleksi “ketika usaha baikmu tak dihargai manusia, tapi tetap dicatat Allah”.
+      </div>
+    </section>
+
+    <div class="sectionTitle" style="margin-top:18px">
+      <h2>Bonus Doa</h2>
+      <span>Full-nya tersedia di e-book</span>
+    </div>
+
+    <section class="duaGrid" aria-label="Contoh doa bonus">
+      <article class="dua">
+        <div class="duaTop">
+          <b>Doa Ketika Hati Terasa Berat</b>
+          <span class="src">Al-Baqarah: 286</span>
+        </div>
+        <p class="arab">لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا</p>
+        <p class="latin">Lā yukallifullāhu nafsan illā wus‘ahā.</p>
+        <p class="arti">Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya.</p>
+        <p class="renungan">Kalau berat, bukan berarti kamu gagal—mungkin Allah sedang membesarkan kapasitas hatimu.</p>
+      </article>
+
+      <article class="dua">
+        <div class="duaTop">
+          <b>Doa Memohon Keteguhan Hati</b>
+          <span class="src">HR. Tirmidzi</span>
+        </div>
+        <p class="arab">يَا مُقَلِّبَ ٱلْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ</p>
+        <p class="latin">Yā Muqallibal qulūb, thabbit qalbī ‘alā dīnik.</p>
+        <p class="arti">Wahai Dzat Yang Membolak-balikkan hati, tetapkanlah hatiku di atas agama-Mu.</p>
+        <p class="renungan">Doa ini sederhana, tapi dalam: minta hati yang stabil saat hidup tidak stabil.</p>
+      </article>
+    </section>
+
+    <div class="sectionTitle" style="margin-top:18px">
+      <h2>Apa saja bonusnya?</h2>
+    </div>
+
+    <section class="value" aria-label="Value bonus">
+      <div class="card">
+        <h2>Bonus Eksklusif</h2>
+        <p>Bonus ini dibuat agar pembaca tidak hanya “membaca”, tapi juga “berdoa” dan merasa ditemani.</p>
+        <ul class="check">
+          <li>Doa dengan lafadz berdasarkan <b>Al-Qur’an & Hadis</b></li>
+          <li>✔ <b>Arab + Latin + Terjemahan</b></li>
+          <li>✔ <b>Renungan singkat</b> (tidak berat, mudah dipahami)</li>
+          <li>✔ Cocok dibaca <b>setelah satu refleksi</b> atau <b>sebelum tidur</b></li>
+        </ul>
+      </div>
+
+      <div class="highlight">
+        <b>Kenapa banyak yang suka format ini?</b>
+        <p>
+          Karena rasanya seperti “dibimbing pelan-pelan”: dibaca sebentar, hati tenang,
+          lalu ditutup dengan doa yang benar lafadznya.
+        </p>
+        <div class="ctaRow" style="margin-top:12px">
+          <a class="btn primary" href="https://lynk.id/raofficial" target="_blank" rel="noopener">Beli Rp40.000</a>
+          <a class="btn" href="#testimoni">Baca Testimoni</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="sectionTitle" id="testimoni" style="margin-top:18px">
+      <h2>Testimoni Pembaca </h2>
+    </div>
+
+    <section class="testiGrid" aria-label="Testimoni">
+      <!-- 20 dummy testimonials -->
+      <article class="testi"><p>“Bahasanya adem. Aku bacanya pelan-pelan sebelum tidur, jadi lebih tenang.”</p><div class="who"><span>Rina • Bandung</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Refleksinya singkat tapi kena. Bagian tentang sabar itu ngingetin banget.”</p><div class="who"><span>Fahmi • Surabaya</span><span class="badge">Pembeli</span></div></article>
+      <article class="testi"><p>“Bonus doanya lengkap Arab & latin. Enak buat diamalkan, bukan cuma dibaca.”</p><div class="who"><span>Alia • Jakarta</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Aku suka karena tidak panjang, tapi tetap dalam. Cocok buat yang sibuk.”</p><div class="who"><span>Dimas • Malang</span><span class="badge">Pembeli</span></div></article>
+      <article class="testi"><p>“Satu malam satu bagian. Rasanya seperti ditenangkan pelan-pelan.”</p><div class="who"><span>Sarah • Depok</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Bagian tentang Nabi Yusuf bikin aku belajar jaga hati di kondisi sulit.”</p><div class="who"><span>Rahma • Bogor</span><span class="badge">Pembeli</span></div></article>
+      <article class="testi"><p>“Aku suka layoutnya rapi. Bacanya enak, nggak bikin capek.”</p><div class="who"><span>Putri • Yogyakarta</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Doa sebelum tidur yang ada di bonus itu jadi rutinitas baruku.”</p><div class="who"><span>Hendra • Bekasi</span><span class="badge">Pembeli</span></div></article>
+      <article class="testi"><p>“Bukan cuma kisah, tapi rasa ‘disapa’ untuk yang lagi lelah.”</p><div class="who"><span>Nisa • Semarang</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Simpel tapi kuat. Aku jadi lebih ingat Allah saat lagi overthinking.”</p><div class="who"><span>Iqbal • Tangerang</span><span class="badge">Pembeli</span></div></article>
+      <article class="testi"><p>“Refleksinya nggak menghakimi. Justru bikin ingin kembali pelan-pelan.”</p><div class="who"><span>Wulan • Cirebon</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Bonus doa Qur’an & hadisnya bikin lebih percaya. Ada arab dan artinya.”</p><div class="who"><span>Azka • Solo</span><span class="badge">Pembeli</span></div></article>
+      <article class="testi"><p>“Aku beli untuk hadiah juga. Formatnya bagus dan isinya menenangkan.”</p><div class="who"><span>Lina • Makassar</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Bagian Nabi Ayyub bikin aku malu sendiri… tapi jadi lebih kuat.”</p><div class="who"><span>Fajar • Medan</span><span class="badge">Pembeli</span></div></article>
+      <article class="testi"><p>“Kalimat-kalimatnya mudah diingat. Nggak terlalu panjang, tapi dalam.”</p><div class="who"><span>Hani • Padang</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Landing pagenya rapi. CTA jelas. Aku langsung paham yang aku dapat.”</p><div class="who"><span>Rizky • Bali</span><span class="badge">Pembeli</span></div></article>
+      <article class="testi"><p>“Aku suka vibe hijau-putihnya. Terasa bersih dan menenangkan.”</p><div class="who"><span>Yuni • Pontianak</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Baca ini rasanya kayak ngobrol pelan. Nggak bikin tegang.”</p><div class="who"><span>Arif • Banjarmasin</span><span class="badge">Pembeli</span></div></article>
+      <article class="testi"><p>“Bonus doa bikin aku lebih rutin berdoa setelah baca refleksi.”</p><div class="who"><span>Siti • Palembang</span><span class="badge">Verified</span></div></article>
+      <article class="testi"><p>“Worth it. Aku suka karena fokusnya ketenangan & taat, bukan drama.”</p><div class="who"><span>Yusuf • Jember</span><span class="badge">Pembeli</span></div></article>
+    </section>
+
+    <footer>
+      <div><b>©</b> RA Official — E-Book Refleksi Kisah Nabi & Rasul</div>
+    </footer>
+  </div>
+
+  <!-- Social proof popup (dummy) -->
+  <div class="pop" id="pop" role="status" aria-live="polite">
+    <span class="dot" aria-hidden="true"></span>
+    <div class="txt" id="popText">
+      Ali baru beli e-book.
+      <span class="sub">Baru saja • via Lynk</span>
+    </div>
+    <button class="x" id="popClose" aria-label="Tutup">×</button>
+  </div>
+
+  <!-- Sticky bottom CTA -->
+  <div class="sticky" aria-label="Sticky CTA">
+    <div class="stickyInner">
+      <div class="left">
+        <b>Ketika Para Nabi Diuji, Mereka Tetap Taat</b>
+        <span>Harga Rp40.000 • Bonus doa Qur’an & Hadis</span>
+      </div>
+      <div class="right">
+        <a class="btn primary" href="https://lynk.id/raofficial" target="_blank" rel="noopener">Beli Rp40.000</a>
+        <a class="btn" href="#testimoni">Testimoni</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Dummy social proof popup
+    const pop = document.getElementById("pop");
+    const popText = document.getElementById("popText");
+    const popClose = document.getElementById("popClose");
+
+    const buyers = [
+      "Ali", "Rina", "Fahmi", "Alia", "Dimas", "Sarah", "Rahma", "Putri", "Hendra", "Nisa",
+      "Iqbal", "Wulan", "Azka", "Lina", "Fajar", "Hani", "Rizky", "Yuni", "Arif", "Siti", "Yusuf"
+    ];
+
+    const actions = [
+      "baru beli e-book",
+      "baru checkout e-book",
+      "baru ambil paket e-book",
+      "baru download e-book",
+      "baru order e-book"
+    ];
+
+    function rand(arr){ return arr[Math.floor(Math.random() * arr.length)]; }
+
+    let hideTimer = null;
+    function showPop(){
+      // Avoid showing if user closed it recently
+      if (sessionStorage.getItem("pop_closed") === "1") return;
+
+      const name = rand(buyers);
+      const act = rand(actions);
+      const minutes = Math.floor(Math.random() * 9) + 1; // 1-9
+
+      popText.innerHTML = `${name} ${act}.<span class="sub">${minutes} menit lalu • via Lynk</span>`;
+      pop.style.display = "flex";
+
+      clearTimeout(hideTimer);
+      hideTimer = setTimeout(() => { pop.style.display = "none"; }, 5200);
+    }
+
+    popClose.addEventListener("click", () => {
+      pop.style.display = "none";
+      sessionStorage.setItem("pop_closed", "1");
+    });
+
+    // First popup after a short delay, then repeat every 18-28 seconds
+    setTimeout(() => {
+      showPop();
+      setInterval(showPop, (Math.floor(Math.random() * 11) + 18) * 1000);
+    }, 2500);
+  </script>
+</body>
+</html>
